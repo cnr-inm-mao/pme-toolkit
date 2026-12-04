@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://cnr-inm-mao.github.io/pme-toolkit">
-    <img src="assets/logos/logo-hori-nobg.png" width="300">
+    <img src="assets/logos/logo-hori-nobg.png" alt="PME-toolkit logo" width="300">
   </a>
 </p>
 
@@ -13,6 +13,8 @@ PME-toolkit is a framework for **design-space dimensionality reduction in parame
 - Physics-Driven PME (PD-PME)
 
 The toolkit provides a **reproducible, data-driven workflow** to construct low-dimensional representations of high-dimensional parametric design spaces while preserving a direct link to the original variables.
+
+Developed within the [MAO Research Group at CNR-INM](https://cnr-inm-mao.github.io/). See the [group software overview](https://cnr-inm-mao.github.io/software/pme-toolkit/) and [research datasets](https://cnr-inm-mao.github.io/datasets/).
 
 **Python for daily use. MATLAB for reference validation.**
 
