@@ -14,8 +14,16 @@ Contributions may include:
 * documentation improvements
 * benchmark extensions
 * code improvements
-* Python port contributions
+* Python and MATLAB implementation contributions
 * additional test cases
+
+---
+
+# Community discussions
+
+Use [GitHub Discussions](https://github.com/cnr-inm-mao/pme-toolkit/discussions) for usage questions, methodological exchange, preliminary ideas and research applications. Use Issues for reproducible problems or concrete enhancements.
+
+Please follow the [community code of conduct](CODE_OF_CONDUCT.md). The [roadmap](ROADMAP.md) summarizes current capabilities and community priorities.
 
 ---
 

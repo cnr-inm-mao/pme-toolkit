@@ -1,0 +1,27 @@
+name: Feature or scientific enhancement
+description: Propose a concrete software improvement, benchmark, or methodological implementation.
+title: "[Enhancement]: "
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation and use case
+      description: Describe the scientific or engineering problem and the current limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Suggested validation
+      description: Reference equations, public datasets, expected behavior, numerical comparisons and relevant publications.
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and scope
+      description: Python/MATLAB implications, configuration or API changes, and potential limitations.
