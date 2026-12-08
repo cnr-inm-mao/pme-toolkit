@@ -1,15 +1,19 @@
 # Tutorials
 
-Learn Parametric Model Embedding through worked scientific examples. Start with a small geometry-only parameterization of the RAE2822 airfoil and progress toward the full benchmark.
+Learn Parametric Model Embedding through a sequence of worked examples on the RAE2822 airfoil.
 
-## Available tutorial
+## Available tutorials
 
-**[01 — From geometric KLE to PME](rae2822.md)**
+**[01 — Your first PME model](getting-started.md)**
 
-Six native variables, 729 designs, a comparison with geometric KLE/PCA, and analytical native backmapping. Includes a Python notebook, MATLAB reference script and baseline coordinates.
+Run the released toolkit on the complete RAE2822 benchmark, interpret the retained geometric variability and understand the role of native backmapping.
+
+**[02 — Parametric Model Embedding: analytical backmapping](rae2822.md)**
+
+A self-contained six-variable example demonstrates exact regeneration of the retained geometric variability through an affine parameterizer. Includes a Python notebook, MATLAB reference script and baseline coordinates.
 
 ## Next steps
 
-The full [RAE2822 benchmark regression](../zenodo-regression.md), [Quickstart](../quickstart.md) and [API documentation](../python_api.md) are already available. Future tutorials will build on these resources; they are not yet published.
+The full [RAE2822 benchmark regression](../zenodo-regression.md), [Quickstart](../quickstart.md) and [API documentation](../python_api.md) are available. Future tutorials will cover physics-aware formulations and optimization.
 
 Discuss questions and share research applications in [GitHub Discussions](https://github.com/cnr-inm-mao/pme-toolkit/discussions).
