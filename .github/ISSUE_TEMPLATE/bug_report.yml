@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible installation, execution, or numerical problem.
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and expected behavior
+      description: Explain what happened and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PME-toolkit version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python or MATLAB version, installation method, and relevant dependencies.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Commands, case JSON, public dataset DOI or a small shareable fixture. Remove confidential data and credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: numerical
+    attributes:
+      label: Numerical context (if applicable)
+      description: PME variant, solver, metric/weights, CI, retained dimension, reference results and tolerances.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
