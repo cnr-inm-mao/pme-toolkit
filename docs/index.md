@@ -149,6 +149,14 @@ with explicit datasets, preprocessing settings and solver choices.
 
 ---
 
+## Community and contributions
+
+Ask questions, discuss mathematical formulations and share applications in [GitHub Discussions](https://github.com/cnr-inm-mao/pme-toolkit/discussions).
+
+Use [GitHub Issues](https://github.com/cnr-inm-mao/pme-toolkit/issues) for reproducible bugs and concrete enhancement proposals. Read the [contributing guidelines](https://github.com/cnr-inm-mao/pme-toolkit/blob/main/CONTRIBUTING.md) and [scientific and software roadmap](https://github.com/cnr-inm-mao/pme-toolkit/blob/main/ROADMAP.md) before proposing changes.
+
+---
+
 ## Citation
 
 If you use PME-toolkit in your work, please cite the associated publication (see the *Citation* page).
