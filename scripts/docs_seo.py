@@ -5,7 +5,8 @@ SOFTWARE = GROUP + "software/pme-toolkit/#software"
 DESCRIPTIONS = {
     "index.md": "Open-source Parametric Model Embedding (PME) toolkit for design-space dimensionality reduction, with Python and MATLAB implementations and analytical backmapping.",
     "tutorials/index.md": "Worked scientific tutorials on Parametric Model Embedding and design-space dimensionality reduction.",
-    "tutorials/rae2822.md": "RAE2822 airfoil tutorial comparing geometric KLE/PCA and PME, with six shape variables, analytical backmapping, Python notebook and MATLAB script.",
+    "tutorials/getting-started.md": "Run a first PME model on the published RAE2822 airfoil benchmark using PME-toolkit.",
+    "tutorials/rae2822.md": "Learn PME analytical backmapping and exact regeneration of retained geometric variability for an affine RAE2822 parameterizer, with Python and MATLAB examples.",
     "quickstart.md": "Install and run PME-toolkit in Python or MATLAB using reproducible JSON-driven dimensionality reduction and backmapping examples.",
     "workflow.md": "The PME-toolkit workflow for preparing design variables, geometry and physics, fitting reduced design spaces and reconstructing native variables.",
     "snapshot.md": "Direct and snapshot eigensolvers, weighted PME, numerical-rank control and streamed observation APIs for large design-space datasets.",
