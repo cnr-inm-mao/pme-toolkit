@@ -177,6 +177,8 @@ Larger datasets are managed via:
 
 https://cnr-inm-mao.github.io/pme-toolkit/
 
+Start learning the methodology with the [RAE2822 tutorials](https://cnr-inm-mao.github.io/pme-toolkit/tutorials/), including reproducible Python and MATLAB examples.
+
 Developed within the [MAO Research Group at CNR-INM](https://cnr-inm-mao.github.io/). See the [PME-toolkit research software page](https://cnr-inm-mao.github.io/software/pme-toolkit/) and [benchmark datasets](https://cnr-inm-mao.github.io/datasets/).
 
     mkdocs serve

@@ -14,6 +14,10 @@ theme:
 nav:
   - Home: index.md
   - Quickstart: quickstart.md
+  - Tutorials:
+      - Overview: tutorials/index.md
+      - 01 - Your first PME model: tutorials/getting-started.md
+      - 02 - Analytical backmapping: tutorials/rae2822.md
 
   - Core concepts:
       - Workflow: workflow.md

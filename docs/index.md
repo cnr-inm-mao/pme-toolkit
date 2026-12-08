@@ -123,6 +123,7 @@ Result: **interpretable and optimization-ready reduced spaces**.
 ## Documentation structure
 
 - Quickstart → run the tool immediately  
+- [Tutorials](tutorials/index.md) → worked scientific examples, starting with the RAE2822 airfoil
 - Workflow → full pipeline description  
 - Input data → required data structure  
 - Configuration → JSON specification  
