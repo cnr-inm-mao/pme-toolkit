@@ -16,7 +16,8 @@ nav:
   - Quickstart: quickstart.md
   - Tutorials:
       - Overview: tutorials/index.md
-      - From geometric KLE to PME: tutorials/rae2822.md
+      - 01 - Your first PME model: tutorials/getting-started.md
+      - 02 - Analytical backmapping: tutorials/rae2822.md
 
   - Core concepts:
       - Workflow: workflow.md
