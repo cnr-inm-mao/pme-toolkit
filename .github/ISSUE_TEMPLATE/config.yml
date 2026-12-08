@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and methodological discussions
+    url: https://github.com/cnr-inm-mao/pme-toolkit/discussions
+    about: Ask how to use PME-toolkit, discuss the mathematics, or share research applications.
+  - name: Documentation
+    url: https://cnr-inm-mao.github.io/pme-toolkit/
+    about: Read the quickstart, methodological reference, API and reproducibility documentation.
