@@ -231,6 +231,15 @@ PME-toolkit is an **actively developed research software package**.
 
 ---
 
+## Community and contributions
+
+- [GitHub Discussions](https://github.com/cnr-inm-mao/pme-toolkit/discussions): questions, methodological exchange and research applications.
+- [GitHub Issues](https://github.com/cnr-inm-mao/pme-toolkit/issues): reproducible bugs and concrete enhancement proposals.
+- [Contributing guidelines](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md).
+- [Scientific and software roadmap](ROADMAP.md).
+
+---
+
 ## Citation
 
 See:
